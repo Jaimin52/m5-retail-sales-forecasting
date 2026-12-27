@@ -37,3 +37,6 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Separate local reference project
+/m5-forecasting/

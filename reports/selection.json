@@ -1,0 +1,10 @@
+{
+  "method": "Context 220 + store",
+  "validation_starts": [
+    "2016-02-01",
+    "2016-02-29",
+    "2016-03-28"
+  ],
+  "test_start": "2016-04-25",
+  "horizon": 28
+}
